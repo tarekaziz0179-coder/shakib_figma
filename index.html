@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shakib Al Hasan</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['DM Sans', 'sans-serif'],
+            display: ['Barlow Condensed', 'sans-serif']
+          },
+          colors: {
+            ink: '#06130f',
+            panel: '#0d2019',
+            line: '#1a342a',
+            mint: '#18b887',
+            soft: '#9aa9a1'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-ink text-[#f3f2ec] font-sans antialiased">
+  <!-- Navigation -->
+  <header class="mx-auto flex max-w-[1200px] items-center justify-between px-6 py-5 lg:px-10">
+    <a href="#" class="flex items-center gap-3">
+      <img src="assets/Logo.png" alt="Logo.png">
+    </a>
+    <nav class="hidden items-center gap-8 text-[11px] text-soft md:flex">
+      <a class="transition hover:text-[#1FB57F]" href="#">Home</a>
+      <a class="transition hover:text-[#1FB57F]" href="#">About</a>
+      <a class="transition hover:text-[#1FB57F]" href="#">Career</a>
+      <a class="transition hover:text-[#1FB57F]" href="#">Records</a>
+      <a class="transition hover:text-[#1FB57F]" href="#">Gallery</a>
+      <a class="transition hover:text-[#1FB57F]" href="#">Contact</a>
+      <a href="#contact" class="rounded-full bg-[#1FB57F] px-5 py-2.5 font-semibold text-[#052017] transition hover:bg-emerald-300">Get in touch</a>
+    </nav>
+    <a href="#contact" class="rounded-full bg-mint px-4 py-2 text-[11px] font-semibold text-[#052017] md:hidden">Contact</a>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="mx-auto max-w-[1200px] px-6 pb-12 pt-8 lg:px-10 lg:pb-16 lg:pt-10">
+      <div class="grid items-center gap-10 md:grid-cols-[1.15fr_.85fr] lg:gap-16">
+        <div>
+          <div class="mb-5 flex items-center gap-3 text-[9px] font-bold uppercase tracking-[.24em] text-mint">
+            <span class="h-[2px] w-5 bg-rose-500"></span>
+            Bangladesh <span class="text-[#527064]">•</span> All-rounder <span class="text-[#527064]">•</span> Est. 2006
+          </div>
+          <h1 class="font-display text-[64px] font-bold uppercase leading-[.88] tracking-[-.025em] sm:text-[78px] lg:text-[88px]">
+            The Tiger<br>Who Does<br>It All.
+          </h1>
+          <p class="mt-6 max-w-[440px] text-[13px] leading-[1.8] text-soft">
+            Left-handed batter. Slow left-arm orthodox. Two decades carrying a nation’s hopes — and one of the finest all-rounders the modern game has seen.
+          </p>
+          <div class="mt-6 flex flex-wrap gap-3">
+            <a href="#career" class="rounded-full bg-[#F42A41] px-6 py-3 text-[11px] font-semibold transition hover:bg-[#000000]">Explore career <span class="ml-2">→</span></a>
+            <a href="#records" class="rounded-full border border-line px-6 py-3 text-[11px] font-semibold transition hover:bg-[#F42A41]">View records</a>
+          </div>
+        </div>
+
+        <div id="gallery" class="relative mx-auto w-full max-w-[440px]">
+          <div class="overflow-hidden rounded-[22px] border border-[#1d3a2e] bg-panel shadow-2xl">
+            <img src="assets/shakib-al-hasan.jpg" alt="Shakib Al Hasan in Bangladesh cricket jersey" class="h-[390px] w-full object-cover object-top sm:h-[430px]">
+            <div class="absolute inset-x-3 bottom-3 rounded-xl border border-white/10 bg-[#06130f]/90 px-4 py-3 backdrop-blur">
+              <p class="font-display text-xl font-semibold uppercase">ICC #1 All-Rounder</p>
+              <p class="mt-0.5 text-[10px] text-soft">Top-ranked in Tests, ODIs &amp; T20Is at once (2015)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stats -->
+      <div id="records" class="mt-14 grid grid-cols-2 gap-3 md:grid-cols-4 lg:mt-16 lg:gap-4">
+        <div class="rounded-2xl border border-line bg-panel px-5 py-5">
+          <p class="font-display text-4xl font-bold sm:text-5xl">14,000+</p>
+          <p class="mt-1 text-[10px] text-soft">International runs</p>
+        </div>
+        <div class="rounded-2xl border border-line bg-panel px-5 py-5">
+          <p class="font-display text-4xl font-bold sm:text-5xl">700+</p>
+          <p class="mt-1 text-[10px] text-soft">International wickets</p>
+        </div>
+        <div class="rounded-2xl border border-line bg-panel px-5 py-5">
+          <p class="font-display text-4xl font-bold sm:text-5xl">440+</p>
+          <p class="mt-1 text-[10px] text-soft">International matches</p>
+        </div>
+        <div class="rounded-2xl border border-line bg-panel px-5 py-5">
+          <p class="font-display text-4xl font-bold sm:text-5xl">606</p>
+          <p class="mt-1 text-[10px] text-soft">Runs at the 2019 World Cup</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="border-t border-[#10251d] bg-[#0b1d16]">
+      <div class="mx-auto grid max-w-[1200px] gap-10 px-6 py-14 lg:grid-cols-2 lg:gap-20 lg:px-10 lg:py-16">
+        <div>
+          <p class="mb-4 text-[9px] font-bold uppercase tracking-[.25em] text-rose-400">01 — About</p>
+          <h2 class="font-display text-4xl font-bold uppercase leading-[.95] sm:text-5xl">From Magura to the<br>World Stage</h2>
+          <div class="mt-6 overflow-hidden rounded-xl border border-line text-[11px]">
+            <div class="flex justify-between border-b border-line px-4 py-3"><span class="uppercase tracking-wider text-soft">Born</span><span>24 March 1987 · Magura, Bangladesh</span></div>
+            <div class="flex justify-between border-b border-line px-4 py-3"><span class="uppercase tracking-wider text-soft">Role</span><span>All-rounder</span></div>
+            <div class="flex justify-between border-b border-line px-4 py-3"><span class="uppercase tracking-wider text-soft">Batting</span><span>Left-handed</span></div>
+            <div class="flex justify-between border-b border-line px-4 py-3"><span class="uppercase tracking-wider text-soft">Bowling</span><span>Slow left-arm orthodox</span></div>
+            <div class="flex justify-between px-4 py-3"><span class="uppercase tracking-wider text-soft">Debut</span><span>ODI &amp; T20I 2006 · Test 2007</span></div>
+          </div>
+        </div>
+
+        <div id="career" class="pt-1 lg:pt-7">
+          <h3 class="font-display text-2xl font-bold uppercase leading-tight text-mint sm:text-3xl">Bat. Ball. Field. Captaincy. A cricketer for every situation.</h3>
+          <p class="mt-5 text-[13px] leading-[1.85] text-soft">
+            Shakib Al Hasan grew up playing tape-ball cricket in Magura before rising through Bangladesh’s age-group sides. He made his international debut in 2006 and quickly became the backbone of the national team in all three formats.
+          </p>
+          <p class="mt-4 text-[13px] leading-[1.85] text-soft">
+            Equally capable of anchoring an innings and running through a batting line-up, he spent long stretches as the ICC’s top-ranked ODI all-rounder, captained his country, and won franchise titles across the globe — including two IPL trophies.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="border-t border-line bg-ink">
+    <div class="mx-auto flex max-w-[1200px] flex-col gap-3 px-6 py-7 text-[10px] text-soft sm:flex-row sm:items-center sm:justify-between lg:px-10">
+      <span class="font-semibold tracking-wide text-white">SHAKIB AL HASAN</span>
+      <span>A tribute-style cricket portfolio concept · Built with <span class="text-[#1FB57F]">MD. TAREK AZIZ</span></span>
+    </div>
+  </footer>
+</body>
+</html>
